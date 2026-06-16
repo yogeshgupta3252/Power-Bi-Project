@@ -39,3 +39,6 @@ DAX Calculations
 Data Visualization
 Dashboard Design
 Business Intelligence Reporting
+
+Snapshot of the project:
+Link: 
