@@ -41,4 +41,4 @@ Dashboard Design
 Business Intelligence Reporting
 
 Snapshot of the project:
-Link: 
+Link: https://github.com/yogeshgupta3252/Power-Bi-Project/blob/main/Madhav%20Power%20Bi%20Project%20Snapshot.PNG
